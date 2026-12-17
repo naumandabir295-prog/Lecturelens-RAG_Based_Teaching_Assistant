@@ -1,0 +1,38 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Environments / editor
+.venv/
+venv/
+.vscode/
+__pycache__/
+*.pyc
+
+# Course data (MIT OCW content - do not redistribute)
+audios/
+videos/
+jsons/
+chunks/
+embeddings.joblib
+*.mp3
+*.mp4
+*.wav
+
+# Generated outputs
+response.txt
+prompt.txt
+eval_answers_*.txt
+eval_llm_*.csv
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+
+#others
+eval_questions.csv
+eval_retrieval.csv
+eval_summary.json
+run_eval.py
